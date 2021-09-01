@@ -20,7 +20,7 @@ pkg install wget && wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-
 
 ### 9. (Optional) Add Manjaro default theme
 ```
-wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-arm64/main/fix-xfce.sh && chmod +x fix-xfce.sh && ./fix-xfce.sh
+wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-arm64/main/scripts/fix-xfce.sh && chmod +x fix-xfce.sh && ./fix-xfce.sh
 ```
 
 ### 10. Now run vncserver

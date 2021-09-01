@@ -18,12 +18,17 @@ pkg install wget && wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-
 
 ### 8. Enter new password
 
-### 9. Now run vncserver
+### 9. (Optional) Add Manjaro default theme
+```
+wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-arm64/main/fix-xfce.sh && chmod +x fix-xfce.sh && ./fix-xfce.sh
+```
+
+### 10. Now run vncserver
 ```
 vncserver-start
 ```
 
-### 10. Open RealVNC app and connect to address as shown on screen
+### 11. Open RealVNC app and connect to address as shown on screen
 ```
 Address
 localhost:1
@@ -32,4 +37,4 @@ Name
 Manjaro
 ```
 
-### 11. Now run Anki
+### 12. Now run Anki

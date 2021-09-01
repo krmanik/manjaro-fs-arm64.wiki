@@ -75,7 +75,7 @@ zh_CN.UTF-8
 6. Restart Termux and proot into Manjaro and view result in RealVNC
 
 
-## 7. Firefox getting crashed ?
+## 6. Firefox getting crashed ?
 ```
 export MOZ_FAKE_NO_SANDBOX=1
 

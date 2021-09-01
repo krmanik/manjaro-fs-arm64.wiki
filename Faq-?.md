@@ -1,4 +1,4 @@
-### Manjaro not showing default themes ?
+### 1. Manjaro not showing default themes ?
 
 Run following commands to reset to default Manjaro look.
 
@@ -8,7 +8,7 @@ cp -r /etc/skel/.config/xfce4/panel $HOME/.config/xfce4/panel
 cp /etc/skel/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-panel.xml $HOME/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-panel.xml
 ```
 
-### File permission errors ?
+### 2. File permission errors ?
 Run following commands to fix file permission errors
 ```
 chmod -R 755 /bin /boot /etc/ /home /lib /mnt /opt /run /sbin /srv /usr /var
@@ -18,12 +18,13 @@ chmod -R 555 /sys
 chmod -R 700 /root
 ```
 
-### Not able to run sudo commands ?
+### 3. Not able to run sudo commands ?
+Change `manjaro:manjaro` with `<username>:<password>`
 ```
 chown manjaro:manjaro /usr/bin/sudo && chmod 4755 /usr/bin/sudo
 ```
 
-### vncserver not connecting ?
+### 4. vncserver not connecting ?
 May be vncserver not closed successfully, run following to stop vncserver
 ```
 vncserver-stop
@@ -41,3 +42,44 @@ Then finally start vncserver
 ```
 vncserver 
 ```
+
+
+### 5. Fonts not showing properly ?
+
+1. Install fonts for the language
+```
+sudo pacman -S ttf-bitstream-vera noto-fonts wqy-microhei #chinese
+```
+
+2. Set locale
+
+```
+sudo nano /etc/locale.gen
+```
+
+3. Uncomment the required locale by removing `#`
+
+4. Then run 
+```
+sudo locale-gen
+```
+
+5. Now `local -a` will print following
+```
+C
+en_US.UTF-8
+Posix
+zh_CN.UTF-8
+```
+
+6. Restart Termux and proot into Manjaro and view result in RealVNC
+
+
+## 7. Firefox getting crashed ?
+```
+export MOZ_FAKE_NO_SANDBOX=1
+
+firefox
+```
+
+View more at https://github.com/termux/proot/issues/139

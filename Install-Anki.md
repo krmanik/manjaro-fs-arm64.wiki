@@ -18,9 +18,10 @@ pkg install wget && wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-
 
 ### 8. Enter new password
 
-### 9. (Optional) Add Manjaro default theme
+### 9. Add Manjaro default theme
+Copy and run in Termux (Manjaro proot) to copy default overlays. Make backup of `$HOME/.config` folder.
 ```
-wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-arm64/main/scripts/fix-xfce.sh && chmod +x fix-xfce.sh && ./fix-xfce.sh
+cp -r /etc/skel/.config $HOME
 ```
 
 ### 10. Now run vncserver
@@ -38,3 +39,12 @@ Manjaro
 ```
 
 ### 12. Now run Anki
+
+### 13. Before exiting from Termux stop vncserver
+```
+vncserver-start
+```
+or
+```
+vncserver -kill :1
+```

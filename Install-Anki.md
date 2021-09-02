@@ -50,4 +50,4 @@ vncserver -kill :1
 ```
 
 ## Demo
-https://user-images.githubusercontent.com/12841290/131765043-3abc5d62-e4b5-440f-b740-2e305b43ebe7.mp4
+<a href="https://user-images.githubusercontent.com/12841290/131765043-3abc5d62-e4b5-440f-b740-2e305b43ebe7.mp4"><img src="https://github.com/infinyte7/manjaro-fs-arm64/raw/main/images/screen1.jpg" width="400px"></img></a>

@@ -42,9 +42,12 @@ Manjaro
 
 ### 13. Before exiting from Termux stop vncserver
 ```
-vncserver-start
+vncserver-stop
 ```
 or
 ```
 vncserver -kill :1
 ```
+
+## Demo
+https://user-images.githubusercontent.com/12841290/131765043-3abc5d62-e4b5-440f-b740-2e305b43ebe7.mp4

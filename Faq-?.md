@@ -1,7 +1,10 @@
 ### 1. Manjaro not showing default themes ?
+Note: Make a backup of `$HOME/.config` folder
+```
+mv $HOME/.config $HOME/.config.bak
+```
 
 Run following commands to reset to default Manjaro look.
-
 ```
 cp -r /etc/skel/.config $HOME
 ```

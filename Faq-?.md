@@ -84,3 +84,10 @@ firefox
 ```
 
 View more at https://github.com/termux/proot/issues/139
+
+### 7. Libreoffice not running in termux proot.
+
+Workaround for Libreoffice, needs to bind a fake /proc/version
+```
+touch /root/.version
+```

@@ -14,7 +14,7 @@
 
 3. Use `manjaro.sh` to proot into manjaro rootfs
     ```
-    wget 
+    wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-arm64/main/manjaro.sh
     chmod +x manjaro.sh
     ./manjaro.sh
     ```

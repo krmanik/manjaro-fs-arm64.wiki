@@ -1,0 +1,37 @@
+1. Install [Termux](https://f-droid.org/en/packages/com.termux) from F-Droid and [RealVNC](https://play.google.com/store/apps/details?id=com.realvnc.viewer.android) from play store
+
+2. Copy following commands then paste and run it in Termux
+```
+pkg install wget && wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-arm64/main/manjaro.sh && chmod +x manjaro.sh && ./manjaro.sh
+```
+3. Install missing dependencies. (For audio)
+4. Select `Install the latest rootfs`
+5. Specify the installation directory
+6. Wait for download to complete
+7. Enter new username
+8. Enter new password
+9. Add Manjaro default theme
+Copy and run in Termux (Manjaro proot) to copy default overlays. Make backup of `$HOME/.config` folder.
+```
+cp -r /etc/skel/.config $HOME
+```
+10. Now run vncserver and setup password
+```
+vncserver-start
+```
+11. Open RealVNC app and connect to address as shown on screen
+```
+Address
+localhost:1
+
+Name
+Manjaro
+```
+12. Before exiting from Termux stop vncserver
+```
+vncserver-stop
+```
+or
+```
+vncserver -kill :1
+```

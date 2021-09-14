@@ -89,4 +89,7 @@ View more at https://github.com/termux/proot/issues/139
 
 Workaround for Libreoffice, needs to bind a fake /proc/version
 
-https://github.com/infinyte7/Manjaro-Linux-on-Android/issues/6#issuecomment-885964598
+Copy and run in Manjaro proot
+```
+wget https://raw.githubusercontent.com/infinyte7/manjaro-fs-arm64/main/scripts/fix-libreoffice.py && python fix-libreoffice.py
+```
